@@ -4,7 +4,11 @@ on:
   schedule:
     # schedule build every night
     - cron: "0 0 * * *"
+
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   run-flutter-nightly-build:
